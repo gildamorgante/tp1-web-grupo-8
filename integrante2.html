@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Gilda Morgante - grupo 8</title>
+  <!--Fuente-->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link 
+    href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@6..144,1..1000&family=Jost:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+<div id="header"></div>
+
+<main class="perfil">
+
+  <!-- PRESENTACIÓN -->
+ <section class="perfil-principal">
+  
+  <h2>Gilda Morgante</h2>
+
+  <img src="img/avatar_Gilda.jpg" alt="Foto de Gilda" class="avatar">
+
+  <p><strong>Ciudad:</strong> Rosario </p>
+  <p><strong>Provincia:</strong> Santa Fe</p>
+  <p><strong>Edad:</strong> 35</p>
+
+</section>
+
+  <!-- HABILIDADES -->
+  <section>
+    <h3>Habilidades</h3>
+    <ul>
+      <li>HTML, CSS, c#</li>
+      <li>JavaScript en proceso de aprendizaje</li>
+      <li>Figma para diseño de prototipado </li>
+    </ul>
+
+    <p class="descripcion">
+      Me interesa el diseño de soluciones estratégicas para poder solventar las necesidades de los usuarios finales. Tengo experiencia
+      en análisis de negocio y me apasiona comprender la arquitectura de software. 
+    </p>
+  </section>
+
+  <!-- PELÍCULAS -->
+  <section>
+    <h3>Películas favoritas</h3>
+    <ul>
+      <li>Interestelar</li>
+      <li>Pulp Fiction</li>
+      <li>El señor de los anillos</li>
+    </ul>
+  </section>
+
+  <!-- DISCOS -->
+  <section>
+    <h3>Discos favoritos</h3>
+    <ul>
+      <li>Wish You Were Here- Pink Floyd </li>
+      <li>Say no More- Charly García</li>
+      <li>Play- Moby</li>
+    </ul>
+  </section>
+
+
+
+  <!-- INTERACCIÓN JS OBLIGATORIA -->
+  <section class="interaccion">
+    <button onclick="toggleContacto()" id="btn-contacto">
+     Ver contacto
+     </button>
+      <div id="info-contacto" class="oculto">
+        <p><strong>Teléfono:</strong> +54 9 341 5846415</p>
+        <p><strong>Email:</strong> morgantegilda@gmail.com</p>
+      </div>
+
+    </section>
+
+</main>
+
+<div id="footer"></div>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
